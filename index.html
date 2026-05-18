@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday SHEHBAAZ SINGH 🎂</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Fredoka',sans-serif;
+}
+
+body{
+overflow-x:hidden;
+background:linear-gradient(
+180deg,
+#ffe29f,
+#ffa99f,
+#9be7ff,
+#ffd6f6
+);
+text-align:center;
+min-height:100vh;
+color:#333;
+}
+
+/* STARS */
+
+.star{
+position:fixed;
+font-size:25px;
+animation:twinkle 3s infinite alternate;
+pointer-events:none;
+z-index:1;
+}
+
+@keyframes twinkle{
+
+0%{
+opacity:0.2;
+transform:scale(0.8);
+}
+
+100%{
+opacity:1;
+transform:scale(1.2);
+}
+
+}
+
+/* FLOATING ITEMS */
+
+.float{
+position:fixed;
+bottom:-120px;
+font-size:50px;
+animation:floatUp 10s linear infinite;
+z-index:1;
+opacity:0.9;
+}
+
+@keyframes floatUp{
+
+0%{
+transform:translateY(0);
+}
+
+100%{
+transform:translateY(-120vh);
+}
+
+}
+
+/* HEADER */
+
+header{
+padding-top:50px;
+position:relative;
+z-index:3;
+animation:fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(-30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+h1{
+font-size:70px;
+color:#ff0080;
+text-shadow:
+0 0 10px white,
+0 0 25px #ff66b3;
+animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+}
+
+h2{
+font-size:38px;
+margin-top:10px;
+color:#0077ff;
+}
+
+/* BUTTON */
+
+.magic-btn{
+
+margin-top:40px;
+
+padding:18px 40px;
+
+font-size:28px;
+
+border:none;
+
+border-radius:60px;
+
+background:linear-gradient(
+45deg,
+#ff0080,
+#ff7b00
+);
+
+color:white;
+
+cursor:pointer;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+
+transition:0.4s;
+
+animation:pulse 2s infinite;
+
+}
+
+.magic-btn:hover{
+transform:scale(1.1);
+}
+
+@keyframes pulse{
+
+0%{
+box-shadow:0 0 0 0 rgba(255,0,128,0.5);
+}
+
+70%{
+box-shadow:0 0 0 25px rgba(255,0,128,0);
+}
+
+100%{
+box-shadow:0 0 0 0 rgba(255,0,128,0);
+}
+
+}
+
+/* SCRATCH */
+
+.scratch-section{
+display:none;
+margin-top:40px;
+animation:zoomIn 1s ease;
+}
+
+@keyframes zoomIn{
+
+from{
+transform:scale(0.5);
+opacity:0;
+}
+
+to{
+transform:scale(1);
+opacity:1;
+}
+
+}
+
+.scratch-container{
+
+position:relative;
+
+width:340px;
+height:340px;
+
+margin:auto;
+
+clip-path:path('M170 310 C20 180 0 70 90 40 C140 20 170 60 170 60 C170 60 200 20 250 40 C340 70 320 180 170 310 Z');
+
+overflow:hidden;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+
+animation:heartBeat 1.5s infinite;
+
+}
+
+@keyframes heartBeat{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.03);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+.hidden-photo{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+#scratchCanvas{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+cursor:pointer;
+}
+
+/* PARTY */
+
+.party{
+
+display:none;
+
+margin-top:30px;
+
+font-size:50px;
+
+color:#ff0080;
+
+animation:partyBoom 1s infinite alternate;
+
+}
+
+@keyframes partyBoom{
+
+from{
+transform:scale(1);
+}
+
+to{
+transform:scale(1.1);
+}
+
+}
+
+/* MESSAGE */
+
+.message{
+
+display:none;
+
+max-width:900px;
+
+margin:40px auto;
+
+background:white;
+
+padding:35px;
+
+border-radius:40px;
+
+font-size:28px;
+
+line-height:1.8;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+animation:fadeIn 2s ease;
+
+}
+
+/* PHOTO GALLERY */
+
+.memory-title{
+
+display:none;
+
+font-size:45px;
+
+margin-top:60px;
+
+color:#ff0080;
+
+}
+
+.memory-gallery{
+
+display:none;
+
+grid-template-columns:
+repeat(auto-fit,minmax(220px,1fr));
+
+gap:25px;
+
+padding:40px;
+
+max-width:1200px;
+
+margin:auto;
+
+}
+
+.memory-gallery img{
+
+width:100%;
+
+height:320px;
+
+object-fit:cover;
+
+border-radius:35px;
+
+border:8px solid white;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+
+transition:0.4s;
+
+cursor:pointer;
+
+}
+
+/* VIDEO */
+
+.video-title{
+
+display:none;
+
+font-size:45px;
+
+margin-top:50px;
+
+color:#ff006e;
+
+}
+
+.video-gallery{
+
+display:none;
+
+grid-template-columns:
+repeat(auto-fit,minmax(300px,1fr));
+
+gap:25px;
+
+padding:40px;
+
+max-width:1200px;
+
+margin:auto;
+
+}
+
+/* VIDEO CARD */
+
+.video-box{
+
+background:white;
+
+padding:10px;
+
+border-radius:35px;
+
+box-shadow:
+0 10px 25px rgba(0,0,0,0.25);
+
+overflow:hidden;
+
+}
+
+
+
+/* HORIZONTAL LOOK */
+
+object-fit:cover;
+
+border-radius:25px;
+
+background:black;
+
+cursor:pointer;
+
+transition:0.4s;
+
+}
+
+/* FULLSCREEN VIEW */
+
+video:fullscreen{
+
+width:100vw;
+
+height:100vh;
+
+/* ORIGINAL VIDEO FORMAT */
+
+object-fit:contain;
+
+background:black;
+
+}
+
+video:-webkit-full-screen{
+
+width:100vw;
+
+height:100vh;
+
+object-fit:contain;
+
+background:black;
+
+}
+
+
+/* VIDEO */
+
+.video-gallery video{
+
+width:100%;
+
+height:350px;
+
+object-fit:contain;
+
+background:black;
+
+border-radius:25px;
+
+cursor:pointer;
+
+transition:0.4s;
+
+}
+
+/* FULLSCREEN */
+
+video:fullscreen{
+
+width:100vw;
+
+height:100vh;
+
+object-fit:contain;
+
+background:black;
+
+}
+
+video:-webkit-full-screen{
+
+width:100vw;
+
+height:100vh;
+
+object-fit:contain;
+
+background:black;
+
+}
+
+/* FOOTER */
+
+footer{
+margin-top:60px;
+padding:30px;
+background:#ff0080;
+color:white;
+font-size:24px;
+}
+
+/* AUDIO */
+
+audio{
+display:none;
+}
+
+/* EMOJI ANIMATION */
+
+@keyframes emojiFly{
+
+0%{
+transform:
+translateY(0)
+scale(0);
+
+opacity:1;
+}
+
+100%{
+transform:
+translateY(-150px)
+scale(2);
+
+opacity:0;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- MUSIC -->
+
+<audio id="birthdaySong" autoplay loop>
+
+<source
+src="music.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<!-- STARS -->
+
+<div class="star" style="top:10%;left:10%;">⭐</div>
+<div class="star" style="top:20%;left:80%;">✨</div>
+<div class="star" style="top:70%;left:20%;">🌟</div>
+<div class="star" style="top:50%;left:90%;">⭐</div>
+
+<!-- FLOATING -->
+
+<div class="float" style="left:5%;animation-delay:0s;">🎈</div>
+<div class="float" style="left:20%;animation-delay:2s;">❤️</div>
+<div class="float" style="left:40%;animation-delay:4s;">🎂</div>
+<div class="float" style="left:60%;animation-delay:1s;">🎉</div>
+<div class="float" style="left:80%;animation-delay:3s;">🧸</div>
+
+<!-- HEADER -->
+
+<header>
+
+<h1>Happy Birthday 🎂</h1>
+
+<h2>SHEHBAAZ SINGH 🚗✨</h2>
+
+<button class="magic-btn" onclick="startMagic()">
+
+🎁 Click For Surprise 🎁
+
+</button>
+
+</header>
+
+<!-- SCRATCH -->
+
+<div class="scratch-section" id="scratchSection">
+
+<h2 style="margin-bottom:20px;color:#ff006e;">
+
+Scratch The Magic Heart ❤️
+
+</h2>
+
+<div class="scratch-container">
+
+<img
+src="main.jpeg"
+class="hidden-photo">
+
+<canvas id="scratchCanvas"></canvas>
+
+</div>
+
+</div>
+
+<!-- PARTY -->
+
+<div class="party" id="party">
+
+🎉 SURPRISE 🎉
+
+</div>
+
+<!-- MESSAGE -->
+
+<div class="message" id="message">
+
+Happy Birthday to our cutest little superstar 💖
+
+<br><br>
+
+May your life always be full of happiness,
+toy cars 🚗,
+cakes 🎂,
+cartoons 🎵,
+dancing ✨
+and lots of love ❤️
+
+<br><br>
+
+God bless our cute Shehbaaz Singh 🙏
+
+<br>
+
+Lots of love from Joban Mamu & Prabh Maasi ❤️
+
+</div>
+
+<!-- PHOTOS -->
+
+<h2 class="memory-title" id="memoryTitle">
+
+✨ Cute Memories Of Shehbaaz ✨
+
+</h2>
+
+<div class="memory-gallery" id="photoMemories">
+
+<img src="photo1.jpeg">
+<img src="photo6.jpeg">
+<img src="photo3.jpeg">
+<img src="photo2.jpeg">
+<img src="photo5.jpeg">
+<img src="photo4.jpeg">
+
+</div>
+
+<!-- VIDEOS -->
+
+<h2 class="video-title" id="videoTitle">
+
+🎬 Cute Videos 🎬
+
+</h2>
+
+<div class="video-gallery" id="videoGallery">
+
+<video controls>
+<source src="video1.mp4" type="video/mp4">
+</video>
+
+<video controls>
+<source src="video2.mp4" type="video/mp4">
+</video>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+Made with ❤️ for SHEHBAAZ SINGH 🎂✨
+
+</footer>
+
+<script>
+
+/* START MAGIC */
+
+function startMagic(){
+
+document.getElementById("scratchSection").style.display = "block";
+
+// autoplay fix for mobile
+const song = document.getElementById("birthdaySong");
+
+song.play().catch(() => {
+    console.log("Autoplay blocked, user interaction needed");
+});
+
+}
+
+/* SCRATCH */
+
+const canvas =
+document.getElementById("scratchCanvas");
+
+const ctx =
+canvas.getContext("2d");
+
+const scale = window.devicePixelRatio;
+
+canvas.width = 340 * scale;
+canvas.height = 340 * scale;
+
+canvas.style.width = "340px";
+canvas.style.height = "340px";
+
+ctx.scale(scale, scale);
+
+ctx.fillStyle = "#ff0080";
+
+ctx.fillRect(0,0,340,340);
+
+ctx.font = "40px Fredoka";
+
+ctx.fillStyle = "white";
+
+ctx.fillText("Scratch ❤️",70,180);
+
+let scratching = false;
+
+function scratch(x,y){
+
+ctx.globalCompositeOperation =
+"destination-out";
+
+ctx.beginPath();
+
+ctx.arc(x,y,25,0,Math.PI*2);
+
+ctx.fill();
+
+}
+
+canvas.addEventListener("mousedown",()=> scratching=true);
+
+canvas.addEventListener("mouseup",()=> scratching=false);
+
+canvas.addEventListener("mousemove",(e)=>{
+
+if(!scratching) return;
+
+const rect =
+canvas.getBoundingClientRect();
+
+scratch(
+e.clientX - rect.left,
+e.clientY - rect.top
+);
+
+showSurprise();
+
+});
+
+canvas.addEventListener("touchstart", () => {
+  scratching = true;
+});
+
+canvas.addEventListener("touchend", () => {
+  scratching = false;
+});
+
+canvas.addEventListener(
+  "touchmove",
+  (e) => {
+    e.preventDefault();
+
+    if (!scratching) return;
+
+    const rect = canvas.getBoundingClientRect();
+    const touch = e.touches[0];
+
+    scratch(
+      touch.clientX - rect.left,
+      touch.clientY - rect.top
+    );
+
+    showSurprise();
+  },
+  { passive: false }
+);
+
+function showSurprise(){
+
+document
+.getElementById("party")
+.style.display = "block";
+
+document
+.getElementById("message")
+.style.display = "block";
+
+document
+.getElementById("memoryTitle")
+.style.display = "block";
+
+document
+.getElementById("photoMemories")
+.style.display = "grid";
+
+document
+.getElementById("videoTitle")
+.style.display = "block";
+
+document
+.getElementById("videoGallery")
+.style.display = "grid";
+
+createBoom();
+
+}
+
+/* PARTY BLAST */
+
+function createBoom(){
+
+for(let i=0;i<20;i++){
+
+const boom =
+document.createElement("div");
+
+boom.innerHTML = "🎊";
+
+boom.style.position = "fixed";
+
+boom.style.left =
+Math.random()*100 + "vw";
+
+boom.style.top =
+Math.random()*100 + "vh";
+
+boom.style.fontSize = "40px";
+
+boom.style.zIndex = "9999";
+
+boom.style.animation =
+"boomAnim 1s forwards";
+
+document.body.appendChild(boom);
+
+setTimeout(()=>{
+boom.remove();
+},1000);
+
+}
+
+}
+
+/* PHOTO CLICK MUSIC */
+
+const photos =
+document.querySelectorAll(".memory-gallery img");
+
+photos.forEach(photo => {
+
+photo.addEventListener("click", () => {
+
+const song =
+document.getElementById("birthdaySong");
+
+song.currentTime = 0;
+
+song.play();
+
+photo.style.transform =
+"scale(1.1) rotate(3deg)";
+
+setTimeout(()=>{
+
+photo.style.transform =
+"scale(1) rotate(0deg)";
+
+},500);
+
+createEmojiBlast("❤️");
+
+});
+
+});
+
+
+/* VIDEO CONTROL */
+
+const videos =
+document.querySelectorAll(".video-gallery video");
+
+videos.forEach(video => {
+
+/* WHEN VIDEO PLAY */
+
+video.addEventListener("play", () => {
+
+const song =
+document.getElementById("birthdaySong");
+
+/* PAUSE SONG */
+
+song.pause();
+
+});
+
+/* WHEN VIDEO PAUSE */
+
+video.addEventListener("pause", () => {
+
+const song =
+document.getElementById("birthdaySong");
+
+/* PLAY SONG AGAIN */
+
+song.play();
+
+});
+
+/* WHEN VIDEO ENDS */
+
+video.addEventListener("ended", () => {
+
+const song =
+document.getElementById("birthdaySong");
+
+/* PLAY SONG AGAIN */
+
+song.play();
+
+});
+
+});
+
+/* EMOJI BLAST */
+
+function createEmojiBlast(emoji){
+
+for(let i=0;i<15;i++){
+
+const item =
+document.createElement("div");
+
+item.innerHTML = emoji;
+
+item.style.position = "fixed";
+
+item.style.left =
+Math.random()*100 + "vw";
+
+item.style.top =
+Math.random()*100 + "vh";
+
+item.style.fontSize = "35px";
+
+item.style.zIndex = "9999";
+
+item.style.animation =
+"emojiFly 1.5s forwards";
+
+document.body.appendChild(item);
+
+setTimeout(()=>{
+item.remove();
+},1500);
+
+}
+
+}
+
+</script>
+
+<style>
+
+@keyframes boomAnim{
+
+0%{
+transform:scale(0) rotate(0deg);
+opacity:1;
+}
+
+100%{
+transform:scale(2) rotate(360deg);
+opacity:0;
+}
+
+}
+
+
+/* FULLSCREEN FIX */
+video:fullscreen{
+    width:100vw;
+    height:100vh;
+    object-fit:contain;
+    background:black;
+}
+@media (max-width:768px){
+
+h1{font-size:40px;}
+h2{font-size:22px;}
+
+.memory-gallery{
+grid-template-columns:1fr;
+padding:15px;
+}
+
+.video-gallery{
+grid-template-columns:1fr;
+padding:15px;
+}
+
+.scratch-container{
+    width:90vw;
+    max-width:320px;
+    height:90vw;
+    max-height:320px;
+}
+.magic-btn{
+font-size:18px;
+padding:12px 25px;
+}
+}
+</style>
+
+</body>
+
+</html>
